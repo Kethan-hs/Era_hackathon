@@ -36,6 +36,12 @@ cd frontend
 npm install
 npm run dev
 ```
+<img width="1341" height="718" alt="image" src="https://github.com/user-attachments/assets/eaff1488-e943-486c-bfd1-3938859c20a4" />
+<img width="1213" height="631" alt="image" src="https://github.com/user-attachments/assets/0abfc3c3-92d0-4daa-8377-3cd6bdb0b82c" />
+<img width="1341" height="718" alt="image" src="https://github.com/user-attachments/assets/e6b8a75c-5592-46da-a0de-75d83c6e1601" />
+
+
+
 
 ## Repository Structure
 - `backend/`: FastAPI application and API routes.
